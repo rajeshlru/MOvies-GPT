@@ -51,7 +51,7 @@ Netflix GPT is an intelligent streaming experience that fuses **Netflix’s icon
 |--------------------|-------------------|
 | ![Default GPT Search](https://raw.githubusercontent.com/rajeshlru/Movies-GPT/refs/heads/main/GPT-SEARCH.png) | ![Debouncing Search](https://raw.githubusercontent.com/rajeshlru/Movies-GPT/refs/heads/main/SEARCH-SUGGESTIONS.png) 
 
-![Search Results](https://raw.githubusercontent.com/rajeshlru/Movies-GPT/refs/heads/main/GPT-RESULTS.png) |
+![Search Results](https://raw.githubusercontent.com/rajeshlru/Movies-GPT/refs/heads/main/GPT-RESULTS.png) 
 
 
 ---
